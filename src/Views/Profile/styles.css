@@ -1,0 +1,40 @@
+/**************
+	User Box
+*******************/
+.detail-block{ font-size:16px;}
+.detail-block  .profile-img{ max-width: 150px;}
+.detail-block  .profile-img img{ max-width: 150px;}
+
+.detail-block  .profile-img .change-pass-link{ font-size: 16px; color:var(--yellow); text-decoration: underline; }
+
+.detail-block .media-body { padding-left:60px; }
+.user-info{ }
+.detail-block .detail-row{ margin-bottom: 20px; font-size: 16px; color: #999999;}
+.detail-block .lablename{ font-size: 16px;}
+.detail-block .lablename label{ margin-bottom: 0px; color: var(--darkBlue); font-size: 16px;}
+
+.detail-block h3{ font-size: 16px; color:  #000000; }
+.detail-block p{ margin-bottom: 0px; color: var(--darkGray);} 
+
+/*
+.detail-block input[type="text"],.detail-block input[type="email"]{ padding: 5px 25px; height: 50px;}
+*/
+.detail-block label{ font-size: 16px; padding-left: 0px;}
+.detail-block .checkbox label{ color: #1F2640 !important; margin-bottom: 0px;}
+
+.services-charges h6{ font-size: 18px; color: #333333; font-weight: 600; margin-bottom: 15px;}
+.services-charges .detail-row { margin-bottom: 5px; }
+.detail-block .checkbox{ padding-left: 25px;}
+
+.detail-block select.form-control{ color: #999999; min-width: 160px; }
+
+
+input.edit-input{background:#EEEEEE !important; color:#333333 !important;}
+
+/** Profile Upload Icon **/
+.attached {width:100%;height: 100%;position: relative;margin: 0 0 0px 0;}
+.camera-btn { width: 45px; height: 45px; background: #DFB731; text-align: center; font-size: 15px ; border: 1px solid #ffffff; position: absolute; right: 0; bottom: 0; border-radius: 50% ; color: #fff ; padding: 0px 0 0 1px ; transition: all .3s ease-in-out;    outline: none; }
+/* .attached img { border: 6px solid white; border-radius: 100%; } */
+.btn.camera-btn:hover {  background: #163459; border-color: #163459; color: #fff; }
+
+#upload { height: 0; width: 0; visibility: hidden; display: none; }

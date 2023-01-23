@@ -1,0 +1,15 @@
+.green-tag{
+    background: rgb(91, 198, 88, .14);
+    padding: 3px 12px;
+    color: #5BC658;
+    width: 87px;
+    height: 25px;
+    border-radius: 3px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.red-tag{
+    background: #F3DCDF;
+    color: #DE5868;
+}

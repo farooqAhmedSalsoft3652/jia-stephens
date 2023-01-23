@@ -1,0 +1,23 @@
+
+/****** Notification Page *******/
+.notifications-page .card{ margin-bottom:25px; padding-bottom: 25px; border: none; border-radius: 0px; background: transparent; transition: all .3s ease; border-bottom: 1px solid #f7f7f7; box-shadow: 0px 3px 31px rgba(0, 0, 0, 0.06); }
+
+.notifications-page .card i {font-size: 24px; background: var(--yellow); color: var(--white); width: 50px; height: 50px; border-radius: 12px; display: inline-flex; align-items: center; justify-content: center; margin: 0px 20px 0 0 !important; box-shadow: 0 0 20px 6px rgb(13 147 70 / 7%), 0 2px 9px 0 rgb(13 147 70 / 6%); }
+.notifications-page .card i svg{ transform: rotate(-15deg); margin-left: -5px;}
+.notifications-page .card .media-body {padding-bottom:0px}
+
+.notifications-page .card .media-body h6{ font-size: 18px; color: var(--darkBlue);}
+.notifications-page .card .media-body p {color: var(--gray); font-size: 16px;line-height: 25px; font-weight:400; }
+
+.card-notifications .time-meta{ display: inline-block; position: relative; font-size: 15px; font-weight: 400; color: var(--gray); margin-right: 10px; padding-right: 15px; }
+/* .card-notifications .time-meta:after{ content:""; height:12px; width:2px; background:#000; top:5px; right:0; position:absolute;  } */
+.card-notifications .time-meta:last-child:after{ display:none;}
+.card-notifications .time-meta span{ color: var(--darkBlue);}
+
+
+.markas .marked{ color: #ffffff; border-radius: 3px; display: inline-block; padding: 3px 12px; font-size: 12px; }
+.marked.read{ background-color: #707070; }
+.marked.unread{ background-color: #B08F3E; }
+.select-wrapper select.form-control{}
+
+/* .notifications-page .card .btn-primary{ background-color: #ff0002; font-size: 15px; font-weight: 600; color: #fff; border: none; padding: 7px 25px;} */

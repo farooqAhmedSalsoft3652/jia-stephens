@@ -1,0 +1,37 @@
+:root {
+  --orangeBtn: #FFB607;
+  --darkBlue: #1F1F4F;
+
+}
+
+
+
+/***** Buttons*****/	
+.btn {  color: var(--white); cursor: pointer; padding: 14px 40px; font-size: 16px; font-weight: 500; transition: all 0.6s ease 0s; text-transform: capitalize; line-height: normal; border-radius: 0px;text-align:center; display:inline-block; border-style:solid; border-width: 2px; border-color: transparent;   }
+
+/* .btn:hover { outline: none; text-decoration:none; box-shadow: none; } */
+
+/* Button Primary */
+.btn-primary { color: var(--darkBlue); background: var(--btnPrimColor); border:2px solid (var(--btnPrimColor))  }
+.btn-primary:hover{background-color: var(--darkBlue); color: var(--white);  border-color: var(--darkBlue);}
+.btn-primary:not(:disabled):not(.disabled):active{ color: var(--white); background-color: var(--darkBlue);  border-color: var(--darkBlue); outline: none; box-shadow: none;}
+
+/* Button Secondary */
+.btn-secondary { color: var(--white); background: var(--btnSecColor); border:2px solid (var(--btnPrimColor))  }
+.btn-secondary:hover{background-color: var(--darkBlue); color: var(--white);  border-color: var(--darkBlue);}
+.btn-secondary:not(:disabled):not(.disabled):active{ color: var(--white); background-color: var(--darkBlue);  border-color: var(--darkBlue); outline: none; box-shadow: none;}
+
+/* Button Outline Primary */
+.btn-outline-primary { color: var(--btnPrimColor); background: transparent; border-color:(var(--btnPrimColor))  }
+.btn-outline-primary:hover{background-color: var(--darkBlue); color: var(--white);  border-color: var(--darkBlue);}
+.btn-outline-primary:not(:disabled):not(.disabled):active{ color: var(--white); background-color: var(--darkBlue);  border-color: var(--darkBlue); outline: none; box-shadow: none;}
+
+
+
+
+
+
+
+
+
+
