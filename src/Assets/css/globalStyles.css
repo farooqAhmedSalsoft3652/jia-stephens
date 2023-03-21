@@ -1,5 +1,17 @@
 @import url('https://fonts.googleapis.com/css2?family=Rubik:wght@300;400;500;700&display=swap');
 
+/*******************
+	Page Scroll Bar Styles
+***********************************/
+/* ::selection { color: #fff; background: #032443; } */
+/* ::-webkit-scrollbar { width: 8px; height: 8px; } */
+/* Track */
+/* ::-webkit-scrollbar-track { box-shadow: inset 0 0 5px #e0e0e0; border-radius: 0px; } */
+/* Handle */
+/* ::-webkit-scrollbar-thumb { background: #032443; border-radius: 0px; } */
+/* Handle on hover */
+/* ::-webkit-scrollbar-thumb:hover { background: #032443; } */
+
 body {
     font-family: "Rubik", sans-serif;
     font-weight: 400;
@@ -9,10 +21,13 @@ body {
   }
 
   a {
-    color: var(--black);
+    color: var(--darkBlue);
     text-decoration: none;
     transition: all 0.3s ease-out;
   }  
+  a:hover{
+    color: var(--black);
+  }
   :root {
     --white: #fff;
     --black: #000;
@@ -20,45 +35,30 @@ body {
     --darkGray: #666666;
     --gray: #999999;
     --yellow: #FFB607;
-
     --btnPrimColor: #FFB607;
     --btnSecColor: #FF0000;
-
-    
-    
-    
+    --primColor: #FFB607;
     --smoke-white: #F5F5F5;
-    --primColor: #c90000;
-    --primLightColor: #c90000ba;
+    --green: #5BC658;
+    --red: #ff0000;
     
-    --boxColor: #eef0f4;
-    --lightGray: #d7d7d7;
-    --blue: #056ed8;
-    --red: #FF0000;
-    /* --darkGray: #f9f9f9; */
-    --primHover: #ed8d3733;
-    --lightBlack: #171717;
-    --green: #37ba00;
-    --orange: #ffb81e;
-    --pink: #fe7ab6;
-    --text-primary-theme: #c90000;
-    --seegreen: #00ccdb;
-    --grey: #beb8b8;
   }
 
-.text-purple{ color:#AC57EC; }
-.text-yellow{ color:#FFB300; }
-.text-green{ color:#51CC1D}
+
+.text-primary{ color:var(--darkBlue) !important; }
+.text-green{ color:var(--green) !important; }
+.text-yellow{ color:var( --yellow); }
 .text-danger {color: #FF1625 !important;}
-.text-seegreen {color: #04D4B4 !important;}
 .text-gray{ color:  #666666 !important;}
-.text-lightred{ color: #DC0D0D !important;}
+.text-blue{ color: var(--darkBlue) !important;}
+
+.bg-blue{ background-color: var(--darkBlue) !important; }
+.bg-yellow{ background-color: var(--yellow) !important; }
+.bg-green{ background-color: var(--green);}
 
   .dropdown-toggle.after-none::after{
     display: none;
   }
-
-
 
   /*******************
 	General Calsses Start  
@@ -68,12 +68,9 @@ body {
 
 .mx-n2{ margin-right: -0.5rem !important;  margin-left: -0.5rem !important; }
 
-.shadow-sm { box-shadow: 0 10px 40px 0 rgb(165 165 165 / 8%), 0 2px 9px 0 rgb(6 6 6 / 15%)  !important; }
-
 img{ max-width: 100%;
 vertical-align: middle;
 }
-a { outline: none !important;  text-decoration: none; }
 
 .mt-6 { margin-top: 4rem !important; }
 .mt-7 { margin-top: 5rem !important; }
@@ -86,21 +83,14 @@ a { outline: none !important;  text-decoration: none; }
 .p-lg-6{padding: 4rem;}
 
 
-
-
-.w-auto{ width: auto !important;}
 .border{ border-color: #E2E2E2 !important;}
-
-/* .rounded {border-radius: 10px !important;}
-.rounded {border-radius:49px !important;} */
-
+.rounded-3 {border-radius: 3px !important;}
 .rounded-10 {border-radius: 10px;}
 .rounded-20 {border-radius: 20px;}
 .rounded-30 {border-radius: 30px;}
 
-.bg-light { background: #F9F9F9 !important; }
-.bg-light2{ background:#EEEEEE;}
-
+.w-auto{ width: auto !important;}
+/* Width */
 .width-120 { width: 120px; }
 .width-130 { width: 130px; }
 .width-150 { width: 150px; }
@@ -109,14 +99,14 @@ a { outline: none !important;  text-decoration: none; }
 .width-200 { width: 200px; }
 .width-230 { width: 230px; }
 
-
+/* Height */
 .h-150{ height:150px;}
 .height-500 { height: 500px !important; }
 .height-390 { height: 390px !important; }
 .height-450 { height: 450px !important; }
 
-.z-inxed-1{ z-index: 1;}
 
+/* Font Weight */
 .fw-light{ font-weight: 300 !important;}
 .fw-regular{ font-weight: 400 !important;}
 .fw-medium{  font-weight: 500 !important;}
@@ -124,9 +114,11 @@ a { outline: none !important;  text-decoration: none; }
 .fw-bold{  font-weight: 700 !important;}
 .fw-exbold{  font-weight: 800 !important;}
 
-
-
+/* Shadow */
 .shadow-none{ box-shadow: none !important;}
+.shadow-sm { box-shadow:0 10px 40px 0 rgb(62 57 107 / 7%), 0 2px 9px 0 rgb(62 57 107 / 6%) !important; }
+
+/* Borders */
 .border{ border-color: #E2E2E2 !important;}
 .border-top{ border-top: 1px solid #E2E2E2 !important; }
 .border-bottom{ border-bottom: 1px solid #E2E2E2 !important; }
@@ -138,36 +130,127 @@ a { outline: none !important;  text-decoration: none; }
 ***********************************/
 
 
-.page-title h2 {
-  font-size: 26px;
-  font-weight: 700;
-  margin-top: 0px;
-  text-transform: capitalize;
-  color: var(--darkBlue);
-  margin-bottom: 0px;
-}
+/***** All Table Style *****/
+table { border-collapse: collapse; }
+table.table-bordered thead th{ border-bottom: 1px solid #EEEEEE; border-top: 1px solid #EEEEEE; padding: 1.50rem 2rem;}
+.table-bordered td, .table-bordered th { border: 1px solid #EEEEEE; }
+.table-bordered { }
+.table-bordered thead td,
+.table-bordered thead th { border-bottom-width: 1px; color: #333333;}
 
-.page-title .page-pack {
-  color: #0A0A13;
-  margin: 1px 10px 0 0px;
-  font-size: 29px;
-  border-radius: 50%;
-  display: inline-flex;
+.table th, .table td { color: #333333; padding: 0.75rem 0.5rem;}
+
+table thead tr th:last-child {}
+table thead th {padding-top: 20px;padding-bottom: 20px;  }
+.table thead th { color: #1F1F4F; font-weight: 600; border-bottom: none; }
+
+
+
+/***** All Drop Down Menu *****/
+.dropdown .dropdown-toggle{ font-size:16px ; padding:0px; background:var(--white); border:none; color: #000; }
+.dropdown .dropdown-toggle:after{ display: none;}
+
+.dropdown .dropdown-menu {
+  box-shadow: 0 0 10px 0 rgb(0 0 0 / 20%);
+  border: 1px solid transparent;
+  min-width: 10rem;
+  background:#fff;
+  border-radius:0px;
+  }
+/*
+.dropdown .dropdown-menu:before { display: none;  border: solid transparent; border-color: rgba(194, 225, 245, 0); border-bottom-color: #313131; border-width: 10px; position: absolute; content: ""; bottom: 100%; right:auto; left: 50%; width: 0; margin-left: -10px;}
+*/
+.dropdown .dropdown-menu a.dropdown-item {color: var(--darkBlue) ;padding: 5px 15px; font-size: 16px; font-weight: 500;}
+
+.dropdown .dropdown-menu a.dropdown-item svg {color: var(--yellow); margin-right: 7px; display: inline-block; width: 20px; font-size: 16px; transition: all 0.3s ease-out;}
+
+
+
+.dropdown .dropdown-menu .dropdown-item:hover,
+.dropdown .dropdown-menu .dropdown-item:focus { color: var(--yellow); background-color: transparent;	}
+
+/* .dropdown-menu-group button i.fa{ color:#666666; height:10px; line-height:10px; } */
+/* .dropdown-menu-group .dropdown-menu .dropdown-item { font-size:18px; display: block; width: 100%; padding: 0.4rem 1.5rem; clear: both; font-weight: 400; color: #999999; } */
+
+/* .dropdown-menu-list{}
+.dropdown-menu-list a.dropdown-item:last-child{ margin-right: 0px !important; }
+.dropdown-menu-list a.dropdown-item:last-child:after{ display: none;}
+.dropdown-menu-list a.dropdown-item{ padding-left: 0px !important; padding-right: 0px !important;  margin-right: 15px !important; position: relative;}
+.dropdown-menu-list a.dropdown-item:after{ position: absolute; content: ''; height: 13px; background: #666666; right: -8px; top: 10px; width: 1px; } */
+
+
+
+
+/******
+Table Status Tags (Will be delect after creat components)
+********************/
+
+.status-tag{
+  padding: 3px 5px;
+  width: 100px;
+  /* height: 25px; */
+  border-radius: 3px;
+  display: flex;
   align-items: center;
-  vertical-align: top;
-  justify-content: start;
-  cursor: pointer;
+  text-align: center;
+  justify-content: center;
+  font-weight: 400;
+  font-size: 14px;
+}
+.green-tag{
+  color: #5BC658;
+  background: #E8F7E7; 
+}
+.red-tag{
+  background: #F3DCDF;
+  color: #DE5868;
+}
+.yellow-tag{
+  background-color: #FFF3D7;
+  color: #E19E00;
+}
+
+.status-outline{
+  padding: 3px 5px;
+  width: 100px;
+  border: 2px solid transparent;
+  border-radius: 3px;
+  display: flex;
+  align-items: center;
+  text-align: center;
+  justify-content: center;
+  font-weight: 400;
+  font-size: 14px;
+}
+.status-outline.yellow-tag{
+  border-color: var(--yellow);
+  background-color: transparent;
 }
 
 
 
+/*** Nav Tabs ***/
+.nav-tabs{
+  border-bottom: 0px;
+}
+.nav-tabs .nav-item{ margin-right: 15px;}
+.nav-tabs .nav-item:last-child{ margin-right: 0px;}
+.nav-tabs .nav-link {
+  font-size: 16px;
+  display: block;
+  padding: 10px 20px;
+  color: var(--darkGray);
+  font-weight: 400;
+  text-decoration: none;
+  transition: color .15s ease-in-out,background-color .15s ease-in-out,border-color .15s ease-in-out; }
 
-/*****  Select Box With ( font Owesome )  Arrow *****/
-.select-wrapper { position: relative; display: inline-block;  }
-.select-wrapper select.form-control{ -moz-appearance: none;  -webkit-appearance: none; border:1px solid #707070; min-width: 150px;}
-.select-wrapper:after { content: "";  background: url('../../Assets/images/arrow-down.png') no-repeat left center; background-size: 100% auto;  width: 16px; height: 10px; align-items: center; font-weight: 900; position: absolute; right: 12px; top: 50%; margin-top:-5px; pointer-events: none; }
-.transparent-btn{
+.nav-tabs .nav-link {
+  border: none;
+  box-shadow: 0px 0px 0px #163459;
   background: transparent;
-  border: 0;
-  padding: 0;
-}
+
+  line-height: 1.1; }
+.nav-tabs .nav-link.active,
+.nav-tabs .nav-link:hover,
+.nav-tabs .show>.nav-link {
+  color: var(--btnPrimColor); }

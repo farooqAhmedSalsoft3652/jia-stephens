@@ -4,11 +4,10 @@ import "./styles.css";
 const MainButton = (props) => {
   return (
     <button
-      {...props}
+      // {...props}
       className={`btn ${props.btnClass ? props.btnClass : 'btn-primary' }`}
-      btn-action={props.btnAction}
+      onClick={props.onClick}
       type={props.btnType}
-      // onClick={props?.onClick}
       >
         {props?.btnText}
      </button>

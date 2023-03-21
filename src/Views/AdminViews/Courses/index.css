@@ -1,0 +1,182 @@
+.weeks-input-field{}
+
+.weeks-input-field .btn{
+    padding: 5px;
+    margin: 0 5px;
+    font-size: 22px;
+    line-height: 1;
+    height: 40px;
+    display: inline-flex;
+    align-items: center;
+}
+.weeks-input-field button.add{
+    color:var(--primColor);
+}
+.weeks-input-field button.delete{
+    color: var(--btnSecColor);
+}
+.weeks-input-field .form-control{
+    min-width: 190px;
+}
+.detail-row .link-item{
+    font-weight: 500;
+}
+
+
+.card-price .price{
+    border-bottom: 1px solid #D1D1D1;
+}
+.card-price .price h3{
+    font-size: 25px;
+    color: var(--darkBlue);
+}
+.card-price .price .before-price{
+    font-size: 16px;
+    color: #666666;
+    font-weight: 400;
+}
+
+.card-price .price .discout{
+    font-size: 13px;
+    background: #0E00C0;
+    color: #fff;
+    padding: 5px;
+    display: inline-block;
+    vertical-align: middle;
+    margin-left: 15px;
+}
+
+.card-price .btn.edit{
+    color: var(--darkBlue);
+    font-size: 25px;
+    padding: 0px;
+}
+.course-list{
+    border-bottom: 1px solid #D1D1D1;
+}
+.course-list h4{
+    font-size: 20px;
+    color: var(--darkBlue);
+}
+.course-list p{
+    font-size: 16px;
+    color: var(--darkBlue);
+    margin-top: 10px;
+    margin-bottom: 0px;
+}
+.course-list svg{
+    color: var(--darkBlue);
+    margin-right: 10px;
+}
+.author{
+    border-bottom: 1px solid #D1D1D1;
+}
+.author h3{
+    font-size: 20px;
+}
+.author h5{
+    font-weight: 500;
+    color: var(--darkBlue);
+    font-size: 18px;
+}
+.author h6{
+    font-size: 16px;
+    color: var(--darkGray);
+    font-weight: 400;
+}
+.author img{
+    max-width: 75px;
+    height: 75px;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: center;
+}
+.card-video{
+    background-color: #F3F3F3;
+    padding: 20px;
+    border: none;
+}
+.card-video h3{
+    font-size: 20px;
+    color: var(--darkBlue);
+}
+
+.card-video .videos-list{
+    height: 690px;
+    overflow-y: scroll;
+}
+.card-video .videos-list .list{
+    background-color: #fff;
+    padding: 15px;
+    margin-bottom: 15px;
+}
+.card-video .video-info{}
+.card-video .video-info h5{
+    color: var(--darkBlue);
+    font-size: 20px;
+    font-weight: 400;
+}
+.card-video .video-info p{
+    color: var(--darkGray);
+}
+
+
+.card-video .videos-list::-webkit-scrollbar{
+    display: none; 
+}
+
+
+
+/* Sidebar Scroll */
+
+.card-video .videos-list::-webkit-scrollbar {
+    width: 10px;
+    height: 15px;
+}
+
+.card-video .videos-list::-webkit-scrollbar-track-piece  {
+    background-color: #C2D2E4;
+}
+
+.card-video .videos-list::-webkit-scrollbar-thumb:vertical {
+    height: 30px;
+    width: 10px;
+    background-color: #7777FF;
+}
+
+.card-video .videos-list::-webkit-scrollbar-track  {
+    background-color: #C2D2E4;
+}
+
+.card-video .videos-list::-webkit-scrollbar-thumb {
+    height: 30px;
+    width: 10px;
+    background-color: #7777FF;
+}
+
+
+
+
+
+@media (max-width:1366px) {
+    .weeks-input-field .form-control {
+        min-width: 170px;
+    }
+}
+@media (max-width:1199px) {
+    .weeks-input-field .form-control {
+        min-width: 170px;
+    }
+    .input-column {
+     width: 50%;   
+     flex: 0 0 48%;
+    }
+
+}
+@media (max-width:767px) {
+    .input-column {
+        width: 100%;
+        flex: 0 0 auto;
+    }
+}
+ 

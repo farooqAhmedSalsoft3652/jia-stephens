@@ -1,0 +1,122 @@
+
+
+/*****************           
+Footer
+******************/
+#footer {
+    background: url(../../../Assets/images/footer-bg.png) no-repeat center top;
+    background-size: cover;
+    background-position: center center;
+    padding-top: 80px;
+  }
+  
+  #footer .footer-widgets {
+    padding-bottom: 50px;
+  }
+  
+
+  #footer .widget h3.widget-title {
+    font-size: 19px;
+    padding-bottom: 15px;
+    color: #ffffff;
+    position: relative;
+  }
+  
+  #footer .widget ul.nav {
+    display: block;
+    font-size: 14px;
+    font-weight: 400;
+    padding: 0px;
+    margin: 0px;
+    list-style: none;
+  }
+  
+  #footer .widget li {
+    margin: 13px 0;
+    color: #ffffff;
+  }
+  #footer .widget li a {
+    color: #ffffff;
+    text-decoration: none;
+    position: relative;
+    background: url(../../../Assets/images/arrowlink.png) no-repeat left top 3px;
+    padding-left: 25px;
+  }
+  
+  #footer .widget li a:hover {
+    color: var(--yellow);
+  }
+ 
+ #footer .widget.contact-info li a{ background: none; padding-left: 0px;}
+ 
+  #footer .widget.contact-info li a svg { margin-right: 10px; }
+ 
+  .social-icons {
+    margin-top: 20px;
+    list-style: none;
+  }
+  
+  .social-icons a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    margin-left: 10px;
+    width: 44px;
+    height: 44px;
+    border-radius: 5px 5px 5px 20px;
+    background: #fff;
+    box-shadow: 0px 3px 6px rgba(0, 0, 0, 0.16);
+    transition: 150ms all ease;
+  }
+  
+  
+  .social-icons a:first-child {
+    margin-left: 0px;
+  }
+  
+.social-icons a svg {
+    color: #1F1F4F;
+    font-size: 20px;  
+    transition: 250ms all ease;  
+  }
+  
+  .social-icons a:hover {
+    opacity: 1;
+    transition: 250ms all ease;
+    border-color: #C8AA61;
+  }
+  .social-icons a:hover{ background-color:var(--yellow);}
+  .social-icons a:hover svg{ color: var(--white);}
+  
+  .footer-info address {
+    margin-bottom: 0px;
+    font-size: 14px;
+    color: #CFCFCF;
+  }
+  
+  .footer-info .border-top {
+    border-color: rgb(99, 99, 99, 0.3) !important;
+  }
+  
+  .widget.image-widget p {
+    color: #7E8896;
+    font-size: 14px;
+  }
+
+@media (max-width:1199px){
+  #footer{
+    padding-top: 50px;
+  }
+}
+@media (max-width:991px){
+  #footer .widget h3.widget-title{ padding-bottom: 0px;}
+}
+@media (max-width:767px){
+  #footer {
+    padding-top: 30px;
+  }
+  #footer .footer-widgets {
+    padding-bottom: 20px;
+  }
+}

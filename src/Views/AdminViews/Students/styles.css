@@ -1,0 +1,164 @@
+
+
+
+
+/******
+Data  Table
+********************/
+
+/* .select,
+select.form-control {
+  -webkit-appearance: none;
+  appearance: none;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+  background: url(../../images/arrow-select.png) no-repeat 96% center
+	#ffffff;
+  padding: 0 0 0 20px;
+  color: #989898;
+  transition: all 0.6s ease 0s;
+} */
+
+table.dataTable {  width: 100%; font-size: 16px; font-weight: 500; border-spacing: 0 20px; margin-top: 0px; border-collapse: separate !important; clear: both; }
+
+table.dataTable thead th:before,
+table.dataTable thead th:after { }
+table.dataTable thead th:last-child:before,
+table.dataTable thead th:last-child:after{ display: none; }
+
+table.dataTable thead th,
+table.dataTable tbody td { white-space: nowrap; text-overflow: ellipsis; vertical-align: middle; font-size: 15px; border: none;}
+
+table.dataTable thead tr{ background-color: #ffffff; box-shadow: none; /*box-shadow: 0 0 20px 1px rgb(23 22 22 / 3%), 0 2px 9px 0 rgb(43 43 43 / 17%); */}
+table.dataTable thead th:first-child{ border-top-left-radius: 20px; padding-left: 2.5rem;  }
+table.dataTable thead th:last-child{ border-top-right-radius: 20px; }
+
+
+
+
+table.dataTable th { font-weight: 500; padding:1.2rem 1.4rem 0.5rem 1.4rem; color: #333333; text-transform: uppercase; line-height: 1.1;  background-color: #fff;  }
+table.dataTable td {padding: 1rem 1.4rem; font-weight: 500; color: #666666;}
+table.dataTable tbody tr { background-color: #fff; box-shadow:0 0 20px 1px rgb(23 22 22 / 3%), 0 2px 9px 0 rgb(43 43 43 / 10%); border-radius: 6px; vertical-align: middle;}
+
+table.dataTable tbody td:first-child { border-top-left-radius: 6px; border-bottom-left-radius: 6px; padding-left: 2.5rem;}
+table.dataTable tbody td:last-child { border-top-right-radius: 6px; border-bottom-right-radius: 6px;}
+table.dataTable tbody td .status { font-size: 14px; padding: 5px 15px; line-height: 1.1; display: inline-block;}
+
+table.dataTable thead .sorting:after,
+table.dataTable thead .sorting:before {top: 1rem; color: #333333; font-size: 15px; font-weight: 600; opacity: 1;}
+table.dataTable thead .sorting:after{ opacity: 1;}
+.dataTables_info { text-transform:none; color: #494949; font-weight: 500; padding-top: 0px !important;}
+
+
+/* .dashboard-table table.dataTable thead .sorting:after,
+.dashboard-table table.dataTable thead .sorting:before { top: 1.4rem;}
+
+.dashboard-table table.dataTable thead .sorting_asc:before,
+.dashboard-table table.dataTable thead .sorting_asc:after{ top: 1.4rem; bottom: auto; } */
+
+.main-tabble .dataTables_length label{ color: #333333; font-size: 18px; font-weight: 400; margin-bottom: 0;}
+.main-tabble .dataTables_length select {padding: 4px 15px; border-radius: 50px; height: 50px !important; color: #000; font-size: 15px; box-shadow: none; background-color: #C9C9C9; min-width: 180px; }
+
+.main-tabble .search-wrap{ position:relative;}
+.main-tabble .search-wrap .form-control { width: 370px;  height:45px; color:#989898; font-size:16px; padding:0 40px 0 25px;  box-shadow: 0 0 20px 1px rgb(23 22 22 / 3%), 0 2px 9px 0 rgb(43 43 43 / 17%); background: #ffffff;  border: none;}
+
+.main-tabble .search-wrap:after {font-family: "Font Awesome 5 Free";content: '\f002';position: absolute;font-size: 15px;color:#989898;width: 20px;height: 20px;bottom: 0;display: inline-flex;align-items: center;font-weight: 900;top: 50%;right: 10px;transform: translateY(-50%);}
+
+
+table.dataTable td select.form-control {
+  font-size: 16px;
+  text-align: left;
+  background: transparent;
+  color: #1F2640;
+  font-weight: 400;
+  transition: all 0.6s ease 0s;
+  padding: 5px 25px 5px 0px;
+  line-height: 1;
+  border-radius: 50px;
+  max-width: 140px;
+  width: 100%;
+  outline: none;
+  box-shadow: none;
+  margin-left: 0;
+  height: auto !important;
+}
+
+table.dataTable td .select-wrapper:after{ right: 2px;}
+table.dataTable td .form-control{}
+table.dataTable td .form-control:focus{}
+
+
+/***** Data Table Drop Down *****/
+table.dataTable .dropdown-toggle{ font-size:22px ; padding:5px 10px; background:transparent; border:none; color: #999999; }
+table.dataTable .dropdown-toggle:after{ display: none;}
+table.dataTable .dropdown-menu {/*transform: translate3d(-65px, 38px, 0px) !important;*/ min-width: 8rem;border: 1px dashed #fff;background:#ffffff; box-shadow: 0 0 10px 0 rgb(0,0,0,.3); border-radius:10px; padding:5px 0; }
+/* table.dataTable .dropdown-menu:before {  border: solid transparent; border-color: rgba(194, 225, 245, 0); border-bottom-color: #313131; border-width: 10px; position: absolute; content: ""; bottom: 100%; right:auto; left: 50%; width: 0; margin-left: -10px;} */
+table.dataTable .dropdown-menu a.dropdown-item {color: #666666 ;padding: 5px 15px 5px 15px; margin: 0;width: auto;border-radius: 0;text-align: left; border-bottom: 1px solid #ffffff; font-size: 16px; font-weight: 500; line-height: 1.5;}
+table.dataTable .dropdown-menu a.dropdown-item .svg-inline--fa { padding: 0 10px 0 0; font-size:14px; color: #666666; vertical-align: middle; }
+table.dataTable .dropdown-menu a.dropdown-item:last-child{ border-bottom: none;}
+
+table.dataTable .dropdown-menu a.dropdown-item:hover, 
+table.dataTable .dropdown-menu a.dropdown-item:focus{ color:#000; background: none; }
+
+
+
+/***** Data Table Listing *****/
+.user-listing-top { background-color: #fff;}
+.user-listing-top h4{ font-size: 25px;}
+
+.user-listing-top .form-control,
+.user-listing-top select.form-control { width: 100%; height:50px !important; color:#999999; font-size:16px; padding: 10px 25px; box-shadow: none;  /* box-shadow: 0 0 20px 1px rgb(23 22 22 / 3%), 0 2px 9px 0 rgb(43 43 43 / 17%); */ background: transparent;  border:1px solid #E0E0E0; }
+
+.user-listing-top select.form-control{ background-color:transparent; color: #999999; min-width: 370px;}
+
+.user-listing-top input[type="date"]{ padding:10px 15px; background-color: transparent; color: #666666; background: url(../../Assets/images/icon-calendar.png) no-repeat right 20px center;}
+ 
+.user-listing-top input[type="date"]::-webkit-calendar-picker-indicator {cursor: pointer; margin-right: 2px; opacity: 0; }
+.user-listing-top input[type="date"]::-webkit-calendar-picker-indicator:hover { opacity: 0 } 
+
+.user-listing-top div.dataTables_filter label { margin-top:0px; position: relative; color: #666666; }
+
+
+.user-listing-top .search-wrap{ position:relative;}
+.user-listing-top .search-wrap .form-control { width:100%;  min-width: 290px; padding:0 40px 0 25px; font-size: 16px; display: inline-block; border: 2px solid #E0E0E0; background-color: transparent; margin-left: 0;}
+.user-listing-top .search-wrap:after {font-family: "Font Awesome 5 Free";content: '\f002';position: absolute;font-size: 20px;color:#333333;width: 20px;height: 20px;bottom: 0;display: inline-flex;align-items: center;font-weight: 900;top: 50%;right: 20px;transform: translateY(-50%);}
+
+.data-filter .btn{ padding: 14px 45px;}
+
+.sort-datepicker .input-wrap{ width: 180px; }
+.user-listing-top .sort-datepicker > label { margin-bottom: 10px; padding-top: 0px; }
+.sort-datepicker .input-wrap label{ padding-left: 20px; margin-bottom: 5px; color: #666666; }
+
+.user-listing-top label { color: #666666; margin-bottom: 0px; font-weight: 500; font-family: 'euclid_circular_amedium'; font-size: 18px; margin-bottom: 10px; } 
+
+
+.user-listing-top .dataTables_length label{ font-weight: 500 !important; margin-bottom: 0px;}
+.user-listing-top .dataTables_length select{ width: 80px; min-width: 80px; padding: 8px 15px; height: 40px !important; color: #989898; /* box-shadow: 0 0 20px 1px rgb(23 22 22 / 3%), 0 2px 9px 0 rgb(43 43 43 / 17%); */ box-shadow: none; border-radius: 50px; }
+.user-listing-top .dataTables_length select option {color: #989898;}
+.user-listing-top .dataTables_length .entry-text{ color: #666666; }
+
+/* .user-listing-top .dataTables_length select.form-control{ width: 80px; min-width: inherit; height: 40px;} */
+
+
+/* .user-listing-top .filter-wrap { min-width: 230px; } */
+
+/* .user-listing-top .filter-wrap .select-wrapper{ min-width: 180px;}
+
+.user-listing-top .filter-wrap .btn-primary{ min-width: 180px; padding: 11px 40px;} */
+
+
+/* .user-listing-top .sort-select label{ margin-bottom: 0px;}
+.user-listing-top .sort-select select.form-control{width: 170px;} */
+
+
+.user-listing-top .checkbox label{ color: #1F2640 !important; font-weight: 400; display: inline-block; margin-bottom: 0px; padding-right: 0px;}
+
+.user-listing-top .checkboxs{ padding-top: 11px; }
+.user-listing-top .checkboxs .checkbox{ padding-left: 25px;}
+
+
+.user-listing-top .user-filter .select-wrapper { min-width: 19%; }
+
+

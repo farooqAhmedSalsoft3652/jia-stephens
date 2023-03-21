@@ -1,0 +1,144 @@
+/* Category Page */
+.courses-category{}
+.category-filter{
+  background-color: #F5F6FA;
+}
+.category-filter select.form-select {
+  min-width: 145px;
+  height: 45px;
+  border: none;
+}
+.category-filter .search-wrap .form-control{
+  border: none;
+  width: 350px;
+  height: 45px;
+}
+
+.pay-course-info{
+    background-color: var(--darkBlue);
+}
+.pay-course-info h3{
+    font-size: 25px;
+}
+.pay-course-info h4{
+    font-size: 14px;
+}
+.paycard-selctor img{
+    max-width: 65px;
+}
+
+
+/***** Custom Radio Button *****/
+ .form-check {
+    display: block;
+    min-height: 1.5rem;
+    padding-left: 1.5em;
+    margin-bottom: 0.125rem;
+}
+.form-check .form-check-input{ margin-right: 10px;}
+.form-check .form-check-input{
+    border-color: var(--yellow);
+    width: 1.1rem;
+    height: 1.1rem;
+}
+.form-check-input:focus{
+    box-shadow: none;
+}
+.form-check-input:checked{
+    background-color: var(--yellow);
+}
+.tutor-page{}
+.tutor-page .profile-img{
+    max-width: 180px;
+    height: 180px;
+}
+.tutor-page .profile-img img{
+    max-width: 160px;
+    height: 160px;
+    object-fit: cover;
+    object-position: center;
+}
+.tutor-page .profile-img img{
+    border:8px solid #FFCB4E;
+    border-radius: 50%;;
+}
+.profile-img-shade{
+    border-radius: 50%;
+    border: 10px solid #FFEBBB;
+    height: 180px;
+    width: 180px;
+}
+
+.about-tutor-tabs{
+    justify-content: center;
+    margin-bottom: 3rem;
+}
+.about-tutor-tabs.nav-tabs .nav-item{
+    margin-right:0px ;
+}
+.about-tutor-tabs.nav-tabs .nav-link{
+    background-color: #FFB607;
+    border-radius: 0;
+    padding: 12px 35px
+}
+
+.about-tutor-tabs.nav-tabs .nav-link.active,
+.about-tutor-tabs.nav-tabs .nav-link:hover,
+.about-tutor-tabs.nav-tabs .show>.nav-link{
+    color: var(--darkBlue);
+}
+
+
+@media (max-width: 1399px){
+    .input-column {
+        width: auto;
+        flex: 0 0 30.33%;
+    }
+    .course-card h3 {
+        font-size: 25px;
+    }
+}
+@media (max-width: 1199px){
+    .course-card .price{
+        width: 65px;
+        height: 65px;
+    }
+    .course-card .price h4 {
+        color: var(--white);
+        font-size: 18px;
+    }
+    .course-card .author h6 {
+        font-size: 15px;
+    }
+}
+@media (max-width: 767px){
+
+}
+
+@media (max-width: 991px){
+    .category-filter .search-wrap .form-control{
+        width: 100%;
+    }
+    .course-card .card-header img{
+        width: 100%;
+        height: 300px;
+        object-fit: cover;
+        object-position: center;
+    }
+    .course-sec{
+        background-image: none;
+        background-color: #ffffff;
+    }
+   
+}
+@media (max-width: 575px){
+    .course-card h3 {
+        font-size: 22px;
+    }
+    .course-card .card-header img {
+        height: 250px;
+    }
+}
+
+
+

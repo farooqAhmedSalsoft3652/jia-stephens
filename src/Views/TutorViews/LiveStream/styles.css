@@ -1,0 +1,16 @@
+
+
+.stream-card{
+    min-height: 470px;
+    padding: 100px 0px
+}
+.fa-circle-xmark{
+    color: var(--red);
+    font-size: 80px;
+}
+.stream-card h3{
+    color:#0AB74F;
+}
+.stream-card .btn{
+    padding: 13px 60px;
+}

@@ -1,0 +1,51 @@
+.about-us.whowe-sec{
+    padding-top: 80px;
+    padding-bottom: 100px;
+}
+
+.about-us.whowe-sec > .container:after {
+    bottom: -100px;
+} 
+
+.about-us.course-sec{
+    padding-top: 30px;
+    padding-bottom: 70px;
+    background-position: bottom 20px right 150px;
+}
+.about-us.course-sec:before {
+    position: absolute;
+    left: 0;
+    top: auto;
+    bottom: 50px;
+    content: "";
+    background: url(../../../Assets/images/about-whowe.png) no-repeat left top;
+    background-size: 100% auto;
+    width: 390px;
+    height: 635px;
+}
+
+.tutor-trait{
+    background-color: #1F1F4F;
+}
+.tutor-trait h3{
+    font-size: 25px;
+}
+
+.tutor-trait .icon-box.yellow {
+    background-color: #FEEFCF;
+}
+.tutor-trait .icon-box.pink {
+    background-color: #F9DDEE;
+}
+.tutor-trait .icon-box.blue {
+    background-color: #DCF4FC;
+}
+.tutor-trait .icon-box {
+    width: 90px;
+    height: 90px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 40px;
+    font-family: 'Rubik', sans-serif;
+}

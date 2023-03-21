@@ -1,0 +1,41 @@
+@import url('https://fonts.googleapis.com/css2?family=Rubik:wght@300;400;500;600;700&display=swap');
+
+
+.cat-tag{ padding: 7px 18px; border-radius: 50px; background-color: #0E00C0; color: var(--white); font-size: 13px;}
+.cat-tag.blue{ background-color: #0E00C0; color:#ffffff;}
+.cat-tag.red{ background-color: #FDD5D5; color:#F33636;}
+.cat-tag.green{ background-color: #F0F8E7; color:#9DCF5F;}
+
+.red-tag {
+    background: #F3DCDF;
+    color: #DE5868;
+}
+
+ 
+.page-back {
+    color: var(--darkBlue);
+    margin: 5px 10px 0 0px;
+    font-size: 22px;
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    vertical-align: top;
+    justify-content: start;
+    cursor: pointer;
+}
+.page-title h2 {
+    font-size: 25px;
+    font-weight: 700;
+    margin-top: 0px;
+    text-transform: capitalize;
+    color: var(--darkBlue);
+    margin-bottom: 0px;
+  }
+
+
+
+
+
+
+
+

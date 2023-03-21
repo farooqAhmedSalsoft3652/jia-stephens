@@ -1,28 +1,23 @@
 /***** Input Field *****/
-form label {font-size: 16px; color: var(--darkBlue); font-weight: 400; }
+
+form label,
+label {font-size: 16px; color: var(--darkBlue); font-weight: 500; }
 
 form .form-control,
 .form-control,
 textarea,
 .form-select,
-select {font-size:16px;  background: var(--white); color: var(--black); font-weight: 400; transition: all 0.6s ease 0s; padding: 10px 20px 10px 20px; line-height:1.5; border-radius: 0px; width:100%; outline:none;  box-shadow:0px 0px 5px rgba(0,0,0,0.05); height: 55px; border: 1px solid #ADADBF;}
+select {font-size:16px;  background: var(--white); color: var(--black); font-weight: 400; transition: all 0.6s ease 0s; padding: 10px 20px 10px 20px; line-height:1.1; border-radius: 0px; width:100%; outline:none;  box-shadow:0px 0px 5px rgba(0,0,0,0.05); height: 55px; border: 1px solid #ADADBF;}
 
 .form-control:focus,
-textarea:focus{ outline-offset: -2px; -webkit-appearance: none; box-shadow: 0px 0px 10px rgb(0 0 0 / 10%); outline: none; border: 1px solid var(--darkBlue); color: var(--darkBlue); }
-
-textarea.form-control { height: auto; resize: none; border-radius: 20px; }
-
-/* select,
-select.form-control { font-size: 18px; font-weight: 400;  border: 1px solid #EBEBEB; -webkit-appearance:none; appearance:none; -webkit-user-select: none; -moz-user-select: none; -ms-user-select: none; user-select: none; background-color: transparent; padding: 0 40px 0 20px;color: #999999; transition: all 0.6s ease 0s; height: 52px !important;}
-select option{ color: #000000;}
-select.form-control:focus,
-select:focus{ background-color: transparent; border-color: #fff; color: #fff;} */
-
+textarea:focus,
+.form-select:focus{ outline-offset: -2px; -webkit-appearance: none; box-shadow: 0px 0px 10px rgb(0 0 0 / 10%); outline: none; border: 1px solid var(--darkBlue); color: var(--darkBlue); }
+textarea.form-control { height: auto; resize: none; border-radius: 0px; }
 .form-control:disabled{opacity: 1;background: transparent; border: transparent ; color:#666666; box-shadow: none;}
-
 .form-control[readonly] {opacity: 1;background: #F0F0F0; border: #F0F0F0 ; color:#666666; box-shadow: none;}
 
-.position-relative .form-control { padding-right: calc(50px + 0px); }
+.passField-wrap{ position: relative;}
+.passField-wrap .form-control { padding-right: calc(50px + 0px); }
 
 
 /***** Password Vissible Button *****/
@@ -30,3 +25,21 @@ form button.view-btn {border: 0; background: transparent; padding: 0; top: 50%; 
 form button.view-btn svg {position: initial;transition: .3s ease-in-out;color: #DBDBDB; font-size: 16px; margin-bottom: 0px;}
 form button.view-btn:hover i {color: #b3b3b3;}
 form button.view-btn:focus {background: transparent !important;}
+
+
+/*****  Select Box With Arrow *****/
+.select-wrapper { position: relative; display: inline-block;  }
+.select-wrapper select.form-control{ -moz-appearance: none;  -webkit-appearance: none; min-width: 150px;}
+.select-wrapper:after { content: "";  background: url('../../../Assets/images/arrow-down.png') no-repeat left center; background-size: 100% auto;  width: 16px; height: 10px; align-items: center; font-weight: 900; position: absolute; right: 12px; top: 50%; margin-top:-5px; pointer-events: none; }
+.transparent-btn{
+  background: transparent;
+  border: 0;
+  padding: 0;
+}
+
+@media (max-width:1666px) {
+    form .form-control, .form-control, .form-select, select{
+        height: 45px;
+    }
+    textarea.form-control { height: auto; resize: none; border-radius: 0px; }
+}

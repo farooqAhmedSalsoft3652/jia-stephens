@@ -1,0 +1,67 @@
+.login-page:before{
+        position: absolute;
+        left: 0;
+        top: 0;
+        content: "";
+        background: url(../../../Assets/images/blue-circle-h.png) no-repeat left top;
+        background-size: 100% auto;
+        width: 450px;
+        height: 635px;
+    
+}
+
+.contact-page .img-wrapper{ padding-left: 50px; padding-bottom: 50px; padding-right: 70px;}
+.contact-page .img-wrapper img{ position: relative; z-index: 1; max-width: 430px; width: 100%;}
+.contact-page .img-wrapper:before{ width: 50px; height: 57px; content: ""; position: absolute; top: -20px; right: -0px; background-image: url(../../../Assets/images/spinny.png); }
+.contact-page .img-wrapper:after{ width: 150px; height: 150px; content: ""; position: absolute; bottom: -5px; right: -5px; background: url(../../../Assets/images/circle.png) no-repeat left top; background-size: 100% auto; }
+
+
+.user-login-card{
+    border-radius: 10px;
+    background: #fff;
+    box-shadow: 0px 3px 24px rgba(25, 25, 25, 0.14);
+}
+
+.contact-card h4{
+    font-size: 20px;
+}
+
+.user-login-card .signup-inline{}
+.user-login-card .signup-inline a{}
+
+.user-login-card .login-check {display: block;position: relative;padding: 1px 0 0 25px;margin-bottom: 0;margin-top: 1px ;cursor: pointer;font-size: 15px;-webkit-user-select: none;-moz-user-select: none;-ms-user-select: none;user-select: none;color: var(--darkGray); font-weight: 400;}
+.user-login-card .login-check input {position: absolute;opacity: 0;cursor: pointer;height: 0;width: 0;}
+.user-login-card .login-check .checkmark { position: absolute; top: 3px; left: 0px; height: 17px; width: 17px; border: 1px solid #666666; border-radius: 3px; background-color: #fff; }
+.user-login-card .login-check input:checked ~ .checkmark {}
+.user-login-card .login-check .checkmark:after {content: "";position: absolute;display: none;}
+.user-login-card .login-check input:checked ~ .checkmark:after {display: block;}
+.user-login-card .login-check .checkmark:after {left: 1px;top: 0px;width: 6px;height: 12px;border: solid #163459;border-width: 0 2px 2px 0;-webkit-transform: rotate(45deg);-ms-transform: rotate(45deg);transform: rotate(45deg);right: 0;margin: 0 auto;}
+
+
+@media (max-width:1399px){
+    .contact-page .img-wrapper {
+        padding-left: 0px;
+        padding-bottom: 0px;
+        padding-right: 30px;
+    }   
+}
+@media (max-width:1199px){
+    .contact-page .img-wrapper {
+        margin-right: 0px;
+    }
+    .contact-page .img-wrapper:after{
+        width: 110px;
+        height: 110px;
+        bottom: 15px;
+        right: -5px;
+    }
+    .contact-page .img-wrapper:before {
+        top: -10px;
+        right: 0px;
+    }
+}
+@media (max-width:767px){
+    .login-page:before{
+    width: 60%;
+  }
+}  

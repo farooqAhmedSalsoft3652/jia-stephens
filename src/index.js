@@ -1,24 +1,21 @@
-// import React, { useEffect } from "react";
-import React from "react";
+import 'bootstrap/dist/css/bootstrap.min.css';
+import React, { useEffect } from 'react';
 import ReactDOM from 'react-dom/client';
 import App from './App';
-import { BrowserRouter} from "react-router-dom";
+import '../src/Assets/css/fonts.css';
+import '../src/Assets/css/globalStyles.css';
 
-// const App = () => {
-//   useEffect(() => {
-//     window.location.replace("/user.html");
-//   }, []);
-//   return <div>Jia Stephens Admin </div>;
-// };
+// useEffect(() => {
+//   console.log("useEffect running...");
+//   window.location.replace("/jia-stephens/admin");
+// }, []);
 
+// window.location.replace("/user.html");
 
 
 const root = ReactDOM.createRoot(document.getElementById('root'));
 root.render(
-  <React.StrictMode>
-    <BrowserRouter>
-      <App />
-    </BrowserRouter>
-  </React.StrictMode>
+    <React.StrictMode>
+          <App />
+    </React.StrictMode>
 );
-

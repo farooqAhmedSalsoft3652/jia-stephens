@@ -1,0 +1,50 @@
+.upload-thumb img{
+    max-width: 158px;
+}
+
+.dash-past-course h6{
+    font-size: 18px;
+}
+.dash-past-course p{
+    margin-bottom: 0px;
+}
+.dash-past-course .form-select {
+    width: 90px;
+    height: 40px !important;
+    padding-left: 15px;
+}
+.dash-past-course .select-wrapper:after {
+    width: 12px;
+    right: 10px;
+}
+
+.dash-atten-repo .card-header{
+    min-height: 40px;
+}
+
+.cur-courses{}
+.cur-courses-card .card-header img{ max-width: 52px;}
+.cur-courses-card .card-title{ font-size: 18px;}
+.cur-courses-card .progress{
+    height: 8px;
+    background-color: #fff;
+}
+.cur-courses-card .progress-bar{
+    overflow: hidden;
+    height: 8px;
+}
+.cur-courses-card.light-blue{
+    background-color: #DCDDFC;
+}
+.cur-courses-card.see-blue{
+    background-color: #E2E9F3;
+}
+.cur-courses-card.light-orange{
+    background-color: #F7CAB7;
+}
+
+.dash-notic-board .card-body{
+    min-height: 118px;
+}
+
+

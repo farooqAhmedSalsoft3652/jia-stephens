@@ -41,16 +41,19 @@ i.circle-fill { width: 80px; height: 80px; display: flex; align-items: center; j
 
 /* Modal Form */
 .modal-body .popup-form{ padding-left: 15px; padding-right: 15px; margin-top: 20px; }
-.modal-body .popup-form .form-label{ font-size: 16px; color: #333333; font-weight: 500;}
-.modal-body .popup-form .form-control{ background-color: #fff; border-color: #E0E0E0; color: #808080; padding: 12px 20px;}
+
+.modal-body .popup-form .form-control{ padding: 12px 20px;}
 .modal-body .popup-form .btn{ min-width: 150px; }
 .modal-body .popup-form form button.view-btn { color: var(--black); }
 
-.modal-body .popup-form .select-wrapper { margin-bottom: 30px; margin-top: 30px; }
-.modal-body .popup-form select.form-control{ border:1px solid #707070; color:#EBEBEB; border-radius: 0px;}
-.modal-body .popup-form select.form-control option { color: #EBEBEB; }
 
-.modal-body .popup-form .select-wrapper:after { font-family: "Font Awesome 5 Free"; content: '\f0d7';font-size: 20px;color: #171717;width: 40px;height: 40px;display: inline-flex;align-items: center;font-weight: 900;position: absolute;right: 0px;background: #AAAAAA;top: 0px;justify-content: center;margin-top: 0px; pointer-events: none; }
+/* .popup-form select.form-select{ border:1px solid #ADADBF; color:#EBEBEB; border-radius: 0px;}
+.popup-form select.form-select option { color: #EBEBEB; } */
+
+.popup-form .select-wrapper:after { content: "";  background: url('../../Assets/images/arrow-down.png') no-repeat left center; background-size: 100% auto;  width: 16px; height: 10px; align-items: center; font-weight: 900; position: absolute; right: 12px; top: 50%; margin-top:-5px; pointer-events: none; }
+
+
+/* .modal-body .popup-form .select-wrapper:after { width: 40px;height: 40px;display: inline-flex;align-items: center;font-weight: 900;position: absolute;right: 0px;background: #AAAAAA;top: 0px;justify-content: center;margin-top: 0px; pointer-events: none; } */
 
 .modal-body .popup-form .forgot-pass a { margin-top: 5px; } 
 .modal-body .popup-form .reg-acount a { color: #fff; font-weight: 600; }

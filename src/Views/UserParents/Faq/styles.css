@@ -1,0 +1,25 @@
+.accordion-button{
+    color: var(--darkBlue);
+    font-weight: 500;
+    padding: 20px 15px;
+}
+.accordion-button::after{ background: url(../../../Assets/images/angle-down.png) no-repeat left center;}
+.accordion-button:not(.collapsed)::after{ background: url(../../../Assets/images/angle-up-white.png) no-repeat left center;}
+.accordion-item{
+    color: var(--darkBlue);
+    border: none;
+    border-radius: 10px;
+    background: #fff;
+    box-shadow: 0px 3px 24px rgba(119, 119, 119, 0.03);
+}
+.accordion-button:focus{
+    border: none;
+    box-shadow: none;
+}
+.accordion-item:last-of-type{ border-radius: 10px;}
+.accordion-item:last-of-type .accordion-button.collapsed{  border-radius: 10px;}
+.accordion-item:first-of-type .accordion-button{border-top-left-radius: 10px; border-top-right-radius: 10px;}
+.accordion-button:not(.collapsed){
+    background-color: var(--darkBlue);
+    color: var(--white);
+}

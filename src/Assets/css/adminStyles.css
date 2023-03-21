@@ -1,0 +1,121 @@
+body {
+    font-family: "Rubik", sans-serif;
+    font-weight: 400;
+    background-color: var(--white);
+    font-size: 15px;
+    /* transition: all .3s ease-in-out; */
+  }
+
+.page-title h2 {
+  font-size: 25px;
+  font-weight: 700;
+  margin-top: 0px;
+  text-transform: capitalize;
+  color: var(--darkBlue);
+  margin-bottom: 0px;
+}
+
+.page-title .page-back {
+  color: var(--darkBlue);
+  margin: 5px 10px 0 0px;
+  font-size: 22px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  vertical-align: top;
+  justify-content: start;
+  cursor: pointer;
+}
+
+
+
+
+
+
+/***** All Table Style *****/
+/* table { border-collapse: collapse; }
+table.table-bordered thead th{ border-bottom: 1px solid #EEEEEE; border-top: 1px solid #EEEEEE; padding: 1.50rem 2rem;}
+.table-bordered td, .table-bordered th { border: 1px solid #EEEEEE; }
+.table-bordered { }
+.table-bordered thead td,
+.table-bordered thead th { border-bottom-width: 1px; color: #333333;}
+
+.table th, .table td { color: #333333; padding: 0.75rem 0.5rem;}
+
+table thead tr th:last-child {}
+table thead th {padding-top: 20px;padding-bottom: 20px;  }
+.table thead th { color: #1F1F4F; font-weight: 600; border-bottom: none; }
+ */
+
+
+/***** All Drop Down Menu *****/
+/* .dropdown .dropdown-toggle{ font-size:22px ; padding:0px; background:transparent; border:none; color: #000; }
+.dropdown .dropdown-toggle:after{ display: none;} */
+
+/* .dropdown .dropdown-menu { border: 1px solid transparent; min-width: 10rem;background:#fff; border-radius:0px; padding:10px 0; } */
+/*
+.dropdown .dropdown-menu:before { display: none;  border: solid transparent; border-color: rgba(194, 225, 245, 0); border-bottom-color: #313131; border-width: 10px; position: absolute; content: ""; bottom: 100%; right:auto; left: 50%; width: 0; margin-left: -10px;}
+*/
+/* .dropdown .dropdown-menu a.dropdown-item {color: #666 ;padding: 5px 15px; margin: 0;width: auto;border-radius: 0;text-align: left; text-transform: capitalize;}
+.dropdown .dropdown-menu a.dropdown-item i { padding: 0 10px 0 0; font-size: 18px; color: #008556; }
+
+.dropdown .dropdown-menu .dropdown-item:hover,
+.dropdown .dropdown-menu .dropdown-item:focus { color: #000; background-color: transparent;	} */
+
+/* .dropdown-menu-group button i.fa{ color:#666666; height:10px; line-height:10px; } */
+/* .dropdown-menu-group .dropdown-menu .dropdown-item { font-size:18px; display: block; width: 100%; padding: 0.4rem 1.5rem; clear: both; font-weight: 400; color: #999999; } */
+
+/* .dropdown-menu-list{}
+.dropdown-menu-list a.dropdown-item:last-child{ margin-right: 0px !important; }
+.dropdown-menu-list a.dropdown-item:last-child:after{ display: none;}
+.dropdown-menu-list a.dropdown-item{ padding-left: 0px !important; padding-right: 0px !important;  margin-right: 15px !important; position: relative;}
+.dropdown-menu-list a.dropdown-item:after{ position: absolute; content: ''; height: 13px; background: #666666; right: -8px; top: 10px; width: 1px; } */
+
+
+
+
+/******
+Table Status Tags (Will be delect after creat components)
+********************/
+
+.status-tag{
+  padding: 3px 5px;
+  width: 100px;
+  /* height: 25px; */
+  border-radius: 3px;
+  display: flex;
+  align-items: center;
+  text-align: center;
+  justify-content: center;
+  font-weight: 400;
+  font-size: 14px;
+}
+
+.green-tag{
+  color: #5BC658;
+  background: #E8F7E7; 
+}
+.red-tag{
+  background: #F3DCDF;
+  color: #DE5868;
+}
+.yellow-tag{
+  background-color: #FFF3D7;
+  color: #E19E00;
+}
+
+
+/**Detail Block***/
+.detail-block{ font-size:16px;}
+.detail-block  .profile-img{ max-width: 150px;}
+.detail-block  .profile-img img{ max-width: 150px;}
+.detail-block  .profile-img .change-pass-link{ font-size: 16px; color:var(--yellow); text-decoration: underline; }
+
+.detail-block .media-body { padding-left:60px; }
+.user-info{ }
+.detail-block .detail-row{ margin-bottom: 20px; font-size: 16px; color: #999999;}
+.detail-block .lablename{ font-size: 16px;}
+.detail-block .lablename label{ margin-bottom: 0px; color: var(--darkBlue); font-size: 16px;}
+
+.detail-block h3{ font-size: 16px; font-weight: 500; }
+.detail-block p{ margin-bottom: 0px; color: var(--darkGray);} 
