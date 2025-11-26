@@ -58,7 +58,7 @@ const LmsProfileEdit = () => {
 
   const [formData, setProfileData] = useState({...profileData});
 
-  //console.log("Form Data",formData);  
+  console.log("Form Data",formData);  
   useEffect(()=>{
     setProfileData(formData)
   })

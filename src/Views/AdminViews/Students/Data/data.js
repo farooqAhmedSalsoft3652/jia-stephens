@@ -35,7 +35,7 @@ export const studentsData = [
         },
         {
           id: 3,
-          courseTitle: "Arts 3",
+          courseTitle: "Arts 33",
           tutorName: "67",
           purchasedOn: "12/12/2022",
           status: "completed",

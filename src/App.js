@@ -44,16 +44,6 @@ function baseUrl() {
 }
 
 
-
-// function baseUrl() {
-//   return isAdmin.includes("admin") ? 'admin' :
-//   return isAdmin.includes("user") ? 'user' :
-//   return isAdmin.includes("tutor") ? 'tutor' : ''
-// }
- 
-
-
-
 function App() {
 
 //   function changeurl() {

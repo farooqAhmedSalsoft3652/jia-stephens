@@ -92,7 +92,7 @@ const Footer = () => {
 									</a>
 								</Nav.Item>
 								<Nav.Item as="li">
-									<a href={`mailto:${email}`}><FontAwesomeIcon icon={faEnvelope} /> {email}</a>
+									<a href={`mailto:info@gmail.com`}><FontAwesomeIcon icon={faEnvelope} /> {email}</a>
 								</Nav.Item>
 							</Nav>
 						</div>
